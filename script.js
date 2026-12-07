@@ -2,8 +2,7 @@
 // WEBSITE LOADED
 document.addEventListener("DOMContentLoaded", function () {
 
-    console.log("Welcome to John Paul's Portfolio!");
-
+    console.log("Welcome to Christian Andrade's Portfolio!");
 
     // NAVIGATION LINKS
     const navigationLinks = document.querySelectorAll("nav a");
@@ -22,9 +21,17 @@ document.addEventListener("DOMContentLoaded", function () {
     // PROFILE IMAGE CHECK
     const profileImage = document.querySelector(".hero-image img");
 
+    profileImage.addEventListener("load", function () {
+
+        console.log("Profile picture loaded successfully!");
+
+    });
+
     profileImage.addEventListener("error", function () {
 
-        console.error("Profile picture not found. Check images folder.");
+        console.error(
+            "Profile picture not found. Check images/profile.jpg"
+        );
 
     });
 
